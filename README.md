@@ -86,26 +86,6 @@ npm run resume
 npm run doctor
 ```
 
-## 效果预览
-
-公开发布前建议补这 3 类素材：
-
-- 首页 GIF：展示 `login -> scan -> export` 的完整流程
-- GUI 截图：展示“未操作 / 已下载”双列表界面
-- 导出结果截图：展示单个 notebook 目录和 `manifest.json`
-
-建议把素材放到 `docs/assets/`，然后在这里插入：
-
-```md
-![GUI Preview](docs/assets/gui-overview.png)
-![Export Result](docs/assets/export-result.png)
-```
-
-## 公开版说明
-
-- 本公开版仓库已排除包含真实 NotebookLM 页面数据的离线快照夹具。
-- 若需继续补充页面快照测试，建议使用脱敏的最小 HTML 夹具替代真实页面导出结果。
-
 ## 主要命令
 
 ```powershell
@@ -206,12 +186,3 @@ python run_in_pycharm.py --cli-menu
 - `screenshots/doctor-*.png` / `traces/doctor-*.zip`：doctor 失败留证
 - `reports/export-run-*.json` / `reports/resume-run-*.json`：批次级汇总报告
 - `manifest.json` 内新增 `artifactGroups`，显式标记 `audio` / `slide` 是否因无产物而 `skipped`
-
-## 当前实现边界
-
-- 默认只导出现有产物，不自动生成新的 audio 或 slide
-- slide 默认走 `.pptx`
-- 失败时保存 `screenshot` 和 `trace.zip`
-- 导出批次支持 `partial` 状态，用于表达“部分成功、部分失败”的运行结果
-- 若启用 `--keep-success-trace`，成功样本也会保留 trace 以便回放核验
-- 因 NotebookLM UI 可能变动，若选择器失效，请优先运行 `doctor` 后调整 selector JSON
