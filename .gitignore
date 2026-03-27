@@ -1,0 +1,23 @@
+dist/
+node_modules/
+.idea/
+coverage/
+*.log
+
+# Local runtime data
+.runtime/
+exports/
+playwright-report/
+test-results/
+NotebookLM.html
+NotebookLM_files/
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local exported NotebookLM snapshots
+* - NotebookLM.html
+* - NotebookLM_files/
+
+# Local handoff notes
+未完成部分交接清单.txt

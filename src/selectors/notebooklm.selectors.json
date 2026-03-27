@@ -1,0 +1,251 @@
+{
+  "auth": {
+    "signedOutIndicators": [
+      {
+        "type": "text",
+        "value": "Sign in",
+        "exact": false
+      },
+      {
+        "type": "text",
+        "value": "登录",
+        "exact": false
+      }
+    ],
+    "signedInIndicators": [
+      {
+        "type": "css",
+        "value": "project-grid"
+      },
+      {
+        "type": "css",
+        "value": "project-button .primary-action-button"
+      },
+      {
+        "type": "css",
+        "value": "studio-panel"
+      }
+    ]
+  },
+  "home": {
+    "ready": [
+      {
+        "type": "css",
+        "value": "project-grid"
+      },
+      {
+        "type": "text",
+        "value": "我的笔记本",
+        "exact": false
+      }
+    ],
+    "notebookLinks": [
+      {
+        "type": "css",
+        "value": "a[href*=\"/notebook/\"]"
+      },
+      {
+        "type": "css",
+        "value": "a[href*=\"notebooklm.google.com/notebook/\"]"
+      }
+    ],
+    "notebookCards": [
+      {
+        "type": "css",
+        "value": "project-grid project-button"
+      },
+      {
+        "type": "css",
+        "value": "project-button"
+      }
+    ],
+    "notebookCardButton": [
+      {
+        "type": "css",
+        "value": ".primary-action-button"
+      }
+    ],
+    "notebookCardTitle": [
+      {
+        "type": "css",
+        "value": ".project-button-title"
+      }
+    ]
+  },
+  "notebook": {
+    "ready": [
+      {
+        "type": "css",
+        "value": "studio-panel"
+      },
+      {
+        "type": "text",
+        "value": "Studio",
+        "exact": false
+      }
+    ],
+    "studioTab": [
+      {
+        "type": "role",
+        "role": "tab",
+        "name": "Studio",
+        "exact": false
+      },
+      {
+        "type": "text",
+        "value": "Studio",
+        "exact": false
+      }
+    ],
+    "studioRoot": [
+      {
+        "type": "css",
+        "value": "studio-panel"
+      }
+    ],
+    "audioCards": [
+      {
+        "type": "css",
+        "value": "artifact-library-item:has(.artifact-stretched-button[aria-description*=\"音频概览\"])"
+      },
+      {
+        "type": "css",
+        "value": "artifact-library-item:has(.artifact-stretched-button[aria-description*=\"Audio Overview\"])"
+      }
+    ],
+    "slideCards": [
+      {
+        "type": "css",
+        "value": "artifact-library-item:has(.artifact-stretched-button[aria-description*=\"幻灯片\"])"
+      },
+      {
+        "type": "css",
+        "value": "artifact-library-item:has(.artifact-stretched-button[aria-description*=\"Slide\"])"
+      }
+    ],
+    "artifactTitle": [
+      {
+        "type": "css",
+        "value": ".artifact-title"
+      }
+    ],
+    "artifactDetails": [
+      {
+        "type": "css",
+        "value": ".artifact-details"
+      }
+    ],
+    "artifactMoreButton": [
+      {
+        "type": "css",
+        "value": ".artifact-more-button"
+      },
+      {
+        "type": "role",
+        "role": "button",
+        "name": "更多",
+        "exact": false
+      },
+      {
+        "type": "role",
+        "role": "button",
+        "name": "More",
+        "exact": false
+      }
+    ],
+    "artifactInlineDownloadButton": [
+      {
+        "type": "role",
+        "role": "button",
+        "name": "下载",
+        "exact": false
+      },
+      {
+        "type": "role",
+        "role": "button",
+        "name": "Download",
+        "exact": false
+      },
+      {
+        "type": "text",
+        "value": "下载",
+        "exact": false
+      },
+      {
+        "type": "text",
+        "value": "Download",
+        "exact": false
+      }
+    ],
+    "artifactDownloadMenuItem": [
+      {
+        "type": "role",
+        "role": "menuitem",
+        "name": "下载",
+        "exact": false
+      },
+      {
+        "type": "role",
+        "role": "menuitem",
+        "name": "Download",
+        "exact": false
+      },
+      {
+        "type": "text",
+        "value": "下载",
+        "exact": false
+      },
+      {
+        "type": "text",
+        "value": "Download",
+        "exact": false
+      }
+    ],
+    "menuRoot": [
+      {
+        "type": "css",
+        "value": ".cdk-overlay-container [role=\"menu\"]"
+      },
+      {
+        "type": "css",
+        "value": ".cdk-overlay-container .mat-mdc-menu-panel"
+      }
+    ],
+    "downloadPptxMenuItem": [
+      {
+        "type": "role",
+        "role": "menuitem",
+        "name": "PowerPoint",
+        "exact": false
+      },
+      {
+        "type": "text",
+        "value": "PowerPoint",
+        "exact": false
+      },
+      {
+        "type": "text",
+        "value": ".pptx",
+        "exact": false
+      }
+    ],
+    "downloadPdfMenuItem": [
+      {
+        "type": "role",
+        "role": "menuitem",
+        "name": "PDF",
+        "exact": false
+      },
+      {
+        "type": "text",
+        "value": "PDF",
+        "exact": false
+      },
+      {
+        "type": "text",
+        "value": ".pdf",
+        "exact": false
+      }
+    ]
+  }
+}

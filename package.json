@@ -1,0 +1,36 @@
+{
+  "name": "notebooklm-bulk-exporter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NotebookLM local bulk exporter with resumable CLI workflows.",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.11.0"
+  },
+  "bin": {
+    "notebooklm-exporter": "dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json && node scripts/copy-assets.mjs",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "login": "tsx src/index.ts login",
+    "scan": "tsx src/index.ts scan",
+    "export": "tsx src/index.ts export",
+    "resume": "tsx src/index.ts resume",
+    "doctor": "tsx src/index.ts doctor"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "playwright": "^1.52.0",
+    "sql.js": "^1.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/sql.js": "^1.4.9",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}
